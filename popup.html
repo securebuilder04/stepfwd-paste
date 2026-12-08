@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>STEPfwd Paste</title>
+  <style>
+    body { width: 340px; margin: 0; padding: 12px; font: 13px system-ui, sans-serif; color: #0f172a; }
+    p { margin: 0 0 8px; color: #334155; }
+    textarea { width: 100%; box-sizing: border-box; height: 120px; font: 12px ui-monospace, Menlo, monospace; padding: 6px; }
+    button { width: 100%; margin-top: 8px; padding: 12px; font-size: 15px; font-weight: 600; color: #fff; background: #0f766e; border: 0; border-radius: 6px; cursor: pointer; }
+    button:disabled { opacity: .6; cursor: default; }
+    .opt { display: block; margin-top: 8px; font-size: 11px; color: #64748b; }
+    #status { margin-top: 8px; min-height: 16px; color: #475569; }
+    #status.err { color: #b91c1c; }
+  </style>
+</head>
+<body>
+  <p>Paste text, click Type into VM, then click inside the VM terminal within 3 seconds.</p>
+  <textarea id="text" placeholder="Paste your text here" autofocus></textarea>
+  <button id="go">Type into VM</button>
+  <label class="opt"><input type="checkbox" id="invert"> Letters come out wrong-case in the VM? Tick this to flip them.</label>
+  <div id="status">Ready.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
